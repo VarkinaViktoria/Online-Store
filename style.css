@@ -1,0 +1,483 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+}
+/* Header */
+
+.headContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    
+}
+
+.containerCategory{
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.sizeDivCategory{
+    width: 30%;
+    padding: 10px 0px;
+}
+
+.catologText{
+    padding: 0 0 0 5px;
+    font-size: 18px;
+    color: #383838;
+}
+
+
+
+.category{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    font-size: 18px;
+    
+}
+
+.colorCatalogs{
+    background-color: #ff6d1e;
+    padding: 5px 15px;
+    color: white;
+    border-radius: 5px;
+}
+.colorCatalogs:hover{
+    background-color: #ff5900;
+    box-shadow: 2px 3px 15px #ac816a;
+}
+
+.logoContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.logoSize{
+    width: 120px;
+}
+
+.backetContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.imputAndBacketDiv{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.inputSearch{
+    width: 200px;
+    height: 30px;
+    border: 1px solid black;
+}
+.input{
+    display: flex;
+}
+
+.buttonInputSize{
+    width: 30px;
+    height: 30px;
+    padding: 0px 2px;
+    border: 1px solid black;
+    background-color: black;
+}
+
+.backetIcon{
+    width: 60px;
+}
+
+/* Main */
+
+.mainContainer{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.baner{
+    width: 100%;
+    background-image: url("./img/BackRound.png");
+    background-size: cover;
+    gap: 50px;
+    margin: 10px 0px;
+}
+
+.infoBaner{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 200px 40px;
+}
+.infoBaner h2{
+    font-size: 70px;
+    color: white;
+    text-shadow: 2px 3px 20px #636363;
+}
+
+.buttonBaner{
+    width: 200px;
+    padding: 10px 25px;
+    border-radius: 5px;
+    background-color: #ff6d1e;
+    font-size: 17px;
+    color: white;
+    border: none;
+    box-shadow: 2px 3px 15px #ffb289;
+    transition: all 0.2s ease-in-out;
+}
+
+.buttonBaner:hover{
+    background-color: #ff5900;
+    box-shadow: 2px 3px 15px #ac816a;
+}
+
+/* charper */
+
+.sizeChapter{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 350px;
+    align-items: center;
+    gap: 10px;
+    color: #636363;
+
+}
+
+.sizeChapterImg{
+    width: 90px;
+    height: 90px;
+}
+
+.chapterContainer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px 0px;
+}
+
+
+/* Discount */
+
+.discountContainer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 40px;
+}
+
+.discountInfo{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    height: 250px;
+    padding: 10px 10px;
+    background-size: cover;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.discountBaner{
+    width: 700px;
+    height: 250px;
+    padding: 10px 10px;
+    background-image: url("./img/discountBaner.png");
+    background-size: cover;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.sizeBanerBtn{
+    width: 130px;
+    padding: 10px 5px;
+}
+
+.discountDiv{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 5px;
+    font-size: 20px;
+}
+
+.discountDivBtn{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.discountBtn{
+    display: flex;
+    gap: 30px;
+}
+
+.inpunDiscount{
+    height: 30px;
+    border-radius: 5px;
+}
+
+/* carts */
+
+#products {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: center;
+    align-items: center;
+    padding: 5px 15px;
+}
+
+.product-card {
+    flex: 1 1 200px; 
+    border: 1px solid #ccc; 
+    border-radius: 8px; 
+    padding: 10px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center; 
+}
+
+.divContainerCart{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-main {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-around; 
+}
+
+.imgCarts{
+    width: 220px;
+}
+
+/* Попат  */
+
+.divPopatBack{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0000009c; 
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    
+}
+.buttonClose {
+    position: absolute;
+    top: 40px;
+    right: 100px;
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(14, 14, 14);
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.divPopatСommon{
+    overflow-y: auto; 
+    min-width: 50%;
+    max-width: 78%;
+    background-color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+}
+
+.divPopatCart{
+    width: 65%;
+    gap: 4px;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.divPopatInfo{
+    max-width: 24%; 
+    min-width: 250px; 
+    padding: 8px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.imgCartPopat {
+    max-width: 100%; 
+    min-width: 35px;
+}
+
+.divDescription{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    width: 300px;
+    gap: 10px;
+}
+
+.payButtonPopat{
+    margin: 10px 0px 0px 0px;
+}
+
+/* Backet */
+
+.imgCartBacket{
+    width: 100px;
+}
+
+.divPopatBasket {
+    background: white;
+    width: 50%; 
+    max-height: 80%; 
+    min-height: 80%; 
+    overflow-y: auto; 
+    padding: 20px;
+    border-radius: 10px; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.itemDiv{
+    display: flex;
+    
+}
+
+.infoContain{
+    width: 75%;
+    padding: 2px 6px;
+    
+}
+
+.priceContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.plentyProducts{
+    background-color: #e6e6e6;
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.buttonSizeBascet{
+    padding: 5px 10px;
+    background-color: #e6e6e6;
+    border: none;
+
+}
+
+.divCartBunnotdesign{
+    display: flex;
+    justify-content: end;
+    height: 100%;
+}
+
+.buttonPay{
+    background-color: #b0b0b0;
+    color: #eeeeee;
+    width: 200px;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 17px;
+    border: none;
+}
+
+
+/* Footer */
+
+/*contact*/
+
+.contactDiv{
+    display: flex;
+    flex-direction: column;
+    color: #eeeeee;
+    padding: 30px 10px 0px 10px;
+    justify-content: space-between;
+    flex-wrap: wrap
+}
+
+.footerContainer{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    justify-content: space-around;
+    background-color: #1C1C1E;
+    flex-wrap: wrap
+}
+
+
+.footerLocation{
+    padding: 15px 0px;
+}
+
+
+/*button_fix*/
+
+.button_fix {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #1e1e1e5a;
+    border-radius: 100%;
+    color: white;
+    border: 1px solid white;
+}
